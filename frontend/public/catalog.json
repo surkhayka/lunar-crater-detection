@@ -1,0 +1,430 @@
+{
+  "sites": [
+    {
+      "lat": 42.595,
+      "lon": -102.222,
+      "diameter": 16.0,
+      "scale": 1.64,
+      "images": [
+        {
+          "id": "M1101866147R",
+          "date": "2012-09-09",
+          "scale": 1.64,
+          "incidence": 44.18
+        },
+        {
+          "id": "M1132496422R",
+          "date": "2013-08-30",
+          "scale": 1.54,
+          "incidence": 44.28
+        }
+      ],
+      "quality": {
+        "error": 0.36813461780548096,
+        "overlap": 0.4446144104003906,
+        "matches": 1726
+      },
+      "name": "Farside \u00b7 NAC 067",
+      "id": "67",
+      "size": 432,
+      "truth": [
+        259,
+        268
+      ],
+      "split": "test"
+    },
+    {
+      "lat": -7.49106,
+      "lon": -35.505,
+      "diameter": 12.0,
+      "scale": 1.0,
+      "images": [
+        {
+          "id": "M1119114351R",
+          "date": "2013-03-28",
+          "scale": 0.95,
+          "incidence": 18.62
+        },
+        {
+          "id": "M1180349656L",
+          "date": "2015-03-07",
+          "scale": 1.0,
+          "incidence": 18.06
+        }
+      ],
+      "quality": {
+        "error": 0.49990054965019226,
+        "overlap": 0.7313213348388672,
+        "matches": 681
+      },
+      "name": "Nearside \u00b7 NAC 014",
+      "id": "14",
+      "size": 462,
+      "truth": [
+        87,
+        234
+      ],
+      "split": "train"
+    },
+    {
+      "lat": 11.5635,
+      "lon": 165.42,
+      "diameter": 11.0,
+      "scale": 1.25,
+      "images": [
+        {
+          "id": "M1120158780R",
+          "date": "2013-04-09",
+          "scale": 1.19,
+          "incidence": 30.19
+        },
+        {
+          "id": "M1181394311R",
+          "date": "2015-03-19",
+          "scale": 1.25,
+          "incidence": 30.54
+        }
+      ],
+      "quality": {
+        "error": 0.36759474873542786,
+        "overlap": 0.7145318984985352,
+        "matches": 1527
+      },
+      "name": "Farside \u00b7 NAC 032",
+      "id": "32",
+      "size": 760,
+      "truth": [
+        373,
+        276
+      ],
+      "split": "test"
+    },
+    {
+      "lat": 27.8496,
+      "lon": -69.11,
+      "diameter": 10.5,
+      "scale": 1.32,
+      "images": [
+        {
+          "id": "M1119342322L",
+          "date": "2013-03-31",
+          "scale": 1.32,
+          "incidence": 32.41
+        },
+        {
+          "id": "M1165257994R",
+          "date": "2014-09-13",
+          "scale": 1.26,
+          "incidence": 32.89
+        }
+      ],
+      "quality": {
+        "error": 0.5696095824241638,
+        "overlap": 0.6769676208496094,
+        "matches": 1241
+      },
+      "name": "Nearside \u00b7 NAC 068",
+      "id": "68",
+      "size": 690,
+      "truth": [
+        449,
+        418
+      ],
+      "split": "train"
+    },
+    {
+      "lat": 29.2322,
+      "lon": 90.5226,
+      "diameter": 8.7,
+      "scale": 1.36,
+      "images": [
+        {
+          "id": "M1120656220R",
+          "date": "2013-04-15",
+          "scale": 1.36,
+          "incidence": 42.66
+        },
+        {
+          "id": "M1166565879L",
+          "date": "2014-09-28",
+          "scale": 1.3,
+          "incidence": 42.08
+        }
+      ],
+      "quality": {
+        "error": 0.41737350821495056,
+        "overlap": 0.5948123931884766,
+        "matches": 1397
+      },
+      "name": "Farside \u00b7 NAC 071",
+      "id": "71",
+      "size": 610,
+      "truth": [
+        219,
+        500
+      ],
+      "split": "validation"
+    },
+    {
+      "lat": 18.1201,
+      "lon": -157.412,
+      "diameter": 7.6,
+      "scale": 1.4,
+      "images": [
+        {
+          "id": "M1102230943L",
+          "date": "2012-09-14",
+          "scale": 1.4,
+          "incidence": 19.6
+        },
+        {
+          "id": "M1178800923L",
+          "date": "2015-02-17",
+          "scale": 1.31,
+          "incidence": 16.99
+        }
+      ],
+      "quality": {
+        "error": 0.33460932970046997,
+        "overlap": 0.1942424774169922,
+        "matches": 608
+      },
+      "name": "Farside \u00b7 NAC 181",
+      "id": "181",
+      "size": 272,
+      "truth": [
+        77,
+        224
+      ],
+      "split": "train"
+    },
+    {
+      "lat": -28.343,
+      "lon": 14.6986,
+      "diameter": 6.2,
+      "scale": 0.68,
+      "images": [
+        {
+          "id": "M172826758R",
+          "date": "2011-10-09",
+          "scale": 0.43,
+          "incidence": 29.66
+        },
+        {
+          "id": "M1149402261L",
+          "date": "2014-03-14",
+          "scale": 0.68,
+          "incidence": 31.57
+        }
+      ],
+      "quality": {
+        "error": 0.49677690863609314,
+        "overlap": 0.5186328887939453,
+        "matches": 702
+      },
+      "name": "Nearside \u00b7 NAC 201",
+      "id": "201",
+      "size": 522,
+      "truth": [
+        295,
+        365
+      ],
+      "split": "train"
+    },
+    {
+      "lat": -8.36023,
+      "lon": 94.7482,
+      "diameter": 6.0,
+      "scale": 0.99,
+      "images": [
+        {
+          "id": "M1118261988L",
+          "date": "2013-03-18",
+          "scale": 0.94,
+          "incidence": 11.66
+        },
+        {
+          "id": "M1179496822L",
+          "date": "2015-02-25",
+          "scale": 0.99,
+          "incidence": 11.17
+        }
+      ],
+      "quality": {
+        "error": 0.6084167957305908,
+        "overlap": 0.8034868240356445,
+        "matches": 587
+      },
+      "name": "Farside \u00b7 NAC 045",
+      "id": "45",
+      "size": 794,
+      "truth": [
+        364,
+        449
+      ],
+      "split": "test"
+    },
+    {
+      "lat": 17.6137,
+      "lon": -148.835,
+      "diameter": 5.9,
+      "scale": 1.27,
+      "images": [
+        {
+          "id": "M1115151270R",
+          "date": "2013-02-10",
+          "scale": 1.25,
+          "incidence": 34.61
+        },
+        {
+          "id": "M1176391783R",
+          "date": "2015-01-20",
+          "scale": 1.27,
+          "incidence": 35.85
+        }
+      ],
+      "quality": {
+        "error": 0.3490643799304962,
+        "overlap": 0.6594505310058594,
+        "matches": 1485
+      },
+      "name": "Farside \u00b7 NAC 199",
+      "id": "199",
+      "size": 418,
+      "truth": [
+        203,
+        308
+      ],
+      "split": "train"
+    },
+    {
+      "lat": 33.2577,
+      "lon": -155.104,
+      "diameter": 5.8,
+      "scale": 1.61,
+      "images": [
+        {
+          "id": "M1104573559L",
+          "date": "2012-10-11",
+          "scale": 1.61,
+          "incidence": 41.69
+        },
+        {
+          "id": "M1150535269L",
+          "date": "2014-03-27",
+          "scale": 1.5,
+          "incidence": 39.84
+        }
+      ],
+      "quality": {
+        "error": 0.32234328985214233,
+        "overlap": 0.4914255142211914,
+        "matches": 1224
+      },
+      "name": "Farside \u00b7 NAC 083",
+      "id": "83",
+      "size": 578,
+      "truth": [
+        366,
+        361
+      ],
+      "split": "validation"
+    },
+    {
+      "lat": 39.7057,
+      "lon": 153.872,
+      "diameter": 11.2,
+      "scale": 1.53,
+      "images": [
+        {
+          "id": "M1104909108L",
+          "date": "2012-10-15",
+          "scale": 1.53,
+          "incidence": 48.49
+        },
+        {
+          "id": "M1135538524L",
+          "date": "2013-10-04",
+          "scale": 1.45,
+          "incidence": 47.45
+        }
+      ],
+      "quality": {
+        "error": 0.4062516689300537,
+        "overlap": 0.8595762252807617,
+        "matches": 1949
+      },
+      "name": "Farside \u00b7 NAC 061",
+      "id": "61",
+      "size": 740,
+      "truth": [
+        362,
+        432
+      ],
+      "split": "train"
+    },
+    {
+      "lat": -25.35,
+      "lon": 71.4481,
+      "diameter": 5.4,
+      "scale": 0.86,
+      "images": [
+        {
+          "id": "M1103103209L",
+          "date": "2012-09-24",
+          "scale": 0.83,
+          "incidence": 24.61
+        },
+        {
+          "id": "M1164355432R",
+          "date": "2014-09-03",
+          "scale": 0.86,
+          "incidence": 24.58
+        }
+      ],
+      "quality": {
+        "error": 0.43134409189224243,
+        "overlap": 0.4140481948852539,
+        "matches": 767
+      },
+      "name": "Nearside \u00b7 NAC 085",
+      "id": "85",
+      "size": 476,
+      "truth": [
+        404,
+        177
+      ],
+      "split": "train"
+    }
+  ],
+  "report": {
+    "rows": [
+      [
+        "Absolute difference",
+        "3/3",
+        "3/3",
+        "1.00"
+      ],
+      [
+        "Log ratio",
+        "3/3",
+        "3/3",
+        "1.00"
+      ],
+      [
+        "Local change",
+        "3/3",
+        "3/3",
+        "1.00"
+      ],
+      [
+        "CNN",
+        "3/3",
+        "3/3",
+        "1.00"
+      ]
+    ],
+    "summary": "12 visually selected LROC pairs, including 3 held-out sites. Each method ranks the same proposals. Top 1 and Top 5 count sites with a match at those ranks. Reciprocal rank rewards earlier hits.",
+    "caveat": "Pilot experiment only. We reviewed candidate crops and marked visible changes near catalog locations. This favors conspicuous peaks. Unmarked patches are assumed negatives. The sample cannot establish discovery accuracy, false alarms per area or performance on arbitrary uploads."
+  }
+}

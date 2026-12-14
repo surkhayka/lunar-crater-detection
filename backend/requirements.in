@@ -2,3 +2,12 @@ fastapi
 uvicorn
 torch
 opencv-python-headless
+numpy
+pyshp
+requests
+onnx
+python-multipart
+Pillow
+pytest
+httpx
+ruff

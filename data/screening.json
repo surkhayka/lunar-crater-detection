@@ -1,0 +1,1982 @@
+[
+  {
+    "lat": 12.2142,
+    "lon": -147.152,
+    "diameter": 4.2,
+    "scale": 1.33,
+    "images": [
+      {
+        "id": "M1104524015L",
+        "date": "2012-10-10",
+        "scale": 1.33,
+        "incidence": 26.63
+      },
+      {
+        "id": "M1150477887L",
+        "date": "2014-03-26",
+        "scale": 1.27,
+        "incidence": 25.7
+      }
+    ],
+    "row": "1",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 29.2322,
+    "lon": 90.5225,
+    "diameter": 9.1,
+    "scale": 1.37,
+    "images": [
+      {
+        "id": "M1135951026L",
+        "date": "2013-10-09",
+        "scale": 1.37,
+        "incidence": 42.31
+      },
+      {
+        "id": "M1166565879L",
+        "date": "2014-09-28",
+        "scale": 1.3,
+        "incidence": 42.08
+      }
+    ],
+    "row": "10",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 20.8731,
+    "lon": 121.763,
+    "diameter": 5.2,
+    "scale": 1.32,
+    "images": [
+      {
+        "id": "M1120450137L",
+        "date": "2013-04-12",
+        "scale": 1.32,
+        "incidence": 36.2
+      },
+      {
+        "id": "M1166367025L",
+        "date": "2014-09-26",
+        "scale": 1.27,
+        "incidence": 35.23
+      }
+    ],
+    "row": "100",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -16.6172,
+    "lon": -45.507,
+    "diameter": 4.3,
+    "scale": 0.87,
+    "images": [
+      {
+        "id": "M173220158L",
+        "date": "2011-10-14",
+        "scale": 0.4,
+        "incidence": 24.01
+      },
+      {
+        "id": "M1149801056R",
+        "date": "2014-03-18",
+        "scale": 0.87,
+        "incidence": 24.17
+      }
+    ],
+    "row": "104",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 44.3663,
+    "lon": -122.729,
+    "diameter": 4.7,
+    "scale": 1.48,
+    "images": [
+      {
+        "id": "M1147973023R",
+        "date": "2014-02-25",
+        "scale": 1.48,
+        "incidence": 43.69
+      },
+      {
+        "id": "M1178588237R",
+        "date": "2015-02-14",
+        "scale": 1.4,
+        "incidence": 43.11
+      }
+    ],
+    "row": "11",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -27.7564,
+    "lon": -15.461,
+    "diameter": 9.8,
+    "scale": 0.83,
+    "images": [
+      {
+        "id": "M1151957854L",
+        "date": "2014-04-12",
+        "scale": 0.83,
+        "incidence": 49.52
+      },
+      {
+        "id": "M1182565287R",
+        "date": "2015-04-01",
+        "scale": 0.77,
+        "incidence": 50.5
+      }
+    ],
+    "row": "12",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 4.47565,
+    "lon": -112.567,
+    "diameter": 4.3,
+    "scale": 1.13,
+    "images": [
+      {
+        "id": "M191338044L",
+        "date": "2012-05-11",
+        "scale": 1.13,
+        "incidence": 52.8
+      },
+      {
+        "id": "M1121976343L",
+        "date": "2013-04-30",
+        "scale": 1.09,
+        "incidence": 50.03
+      }
+    ],
+    "row": "121",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 43.5268,
+    "lon": 172.867,
+    "diameter": 4.8,
+    "scale": 1.55,
+    "images": [
+      {
+        "id": "M1135410532L",
+        "date": "2013-10-03",
+        "scale": 1.55,
+        "incidence": 49.87
+      },
+      {
+        "id": "M1166025469L",
+        "date": "2014-09-22",
+        "scale": 1.46,
+        "incidence": 48.98
+      }
+    ],
+    "row": "122",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -7.49106,
+    "lon": -35.505,
+    "diameter": 12.0,
+    "scale": 1.0,
+    "images": [
+      {
+        "id": "M1119114351R",
+        "date": "2013-03-28",
+        "scale": 0.95,
+        "incidence": 18.62
+      },
+      {
+        "id": "M1180349656L",
+        "date": "2015-03-07",
+        "scale": 1.0,
+        "incidence": 18.06
+      }
+    ],
+    "row": "14",
+    "status": "train"
+  },
+  {
+    "lat": -28.8685,
+    "lon": -118.828,
+    "diameter": 13.1,
+    "scale": 0.81,
+    "images": [
+      {
+        "id": "M1117295576L",
+        "date": "2013-03-07",
+        "scale": 0.74,
+        "incidence": 29.94
+      },
+      {
+        "id": "M1178529953R",
+        "date": "2015-02-14",
+        "scale": 0.81,
+        "incidence": 29.73
+      }
+    ],
+    "row": "15",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 24.9958,
+    "lon": -141.084,
+    "diameter": 5.6,
+    "scale": 1.51,
+    "images": [
+      {
+        "id": "M1102123664R",
+        "date": "2012-09-12",
+        "scale": 1.51,
+        "incidence": 26.96
+      },
+      {
+        "id": "M1163372530R",
+        "date": "2014-08-22",
+        "scale": 1.43,
+        "incidence": 27.28
+      }
+    ],
+    "row": "150",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -26.8785,
+    "lon": 106.344,
+    "diameter": 4.5,
+    "scale": 0.83,
+    "images": [
+      {
+        "id": "M1102874645L",
+        "date": "2012-09-21",
+        "scale": 0.78,
+        "incidence": 25.97
+      },
+      {
+        "id": "M1164127750L",
+        "date": "2014-08-31",
+        "scale": 0.83,
+        "incidence": 26.09
+      }
+    ],
+    "row": "151",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 16.7347,
+    "lon": -76.09,
+    "diameter": 6.7,
+    "scale": 1.25,
+    "images": [
+      {
+        "id": "M1104059560R",
+        "date": "2012-10-05",
+        "scale": 1.25,
+        "incidence": 25.18
+      },
+      {
+        "id": "M1180620184R",
+        "date": "2015-03-10",
+        "scale": 1.2,
+        "incidence": 24.95
+      }
+    ],
+    "row": "152",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 44.3656,
+    "lon": -122.728,
+    "diameter": 4.2,
+    "scale": 1.65,
+    "images": [
+      {
+        "id": "M1134984043R",
+        "date": "2013-09-28",
+        "scale": 1.65,
+        "incidence": 49.54
+      },
+      {
+        "id": "M1180940518R",
+        "date": "2015-03-14",
+        "scale": 1.4,
+        "incidence": 48.33
+      }
+    ],
+    "row": "16",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 20.7476,
+    "lon": -134.417,
+    "diameter": 4.3,
+    "scale": 1.36,
+    "images": [
+      {
+        "id": "M1119768389R",
+        "date": "2013-04-05",
+        "scale": 1.25,
+        "incidence": 30.56
+      },
+      {
+        "id": "M1165684819R",
+        "date": "2014-09-18",
+        "scale": 1.36,
+        "incidence": 29.83
+      }
+    ],
+    "row": "160",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 22.1151,
+    "lon": -63.053,
+    "diameter": 10.8,
+    "scale": 1.22,
+    "images": [
+      {
+        "id": "M1121657069L",
+        "date": "2013-04-26",
+        "scale": 1.22,
+        "incidence": 49.19
+      },
+      {
+        "id": "M1167575236R",
+        "date": "2014-10-10",
+        "scale": 1.17,
+        "incidence": 47.28
+      }
+    ],
+    "row": "161",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -7.03872,
+    "lon": 45.7702,
+    "diameter": 5.5,
+    "scale": 0.97,
+    "images": [
+      {
+        "id": "M1131544913L",
+        "date": "2013-08-19",
+        "scale": 0.96,
+        "incidence": 22.39
+      },
+      {
+        "id": "M1162163358L",
+        "date": "2014-08-08",
+        "scale": 0.97,
+        "incidence": 22.34
+      }
+    ],
+    "row": "162",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 11.7434,
+    "lon": -138.011,
+    "diameter": 5.3,
+    "scale": 1.29,
+    "images": [
+      {
+        "id": "M1132738720L",
+        "date": "2013-09-02",
+        "scale": 1.29,
+        "incidence": 14.68
+      },
+      {
+        "id": "M1178672893R",
+        "date": "2015-02-15",
+        "scale": 1.21,
+        "incidence": 11.54
+      }
+    ],
+    "row": "163",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 31.4941,
+    "lon": -159.69,
+    "diameter": 4.9,
+    "scale": 1.5,
+    "images": [
+      {
+        "id": "M1135233106L",
+        "date": "2013-10-01",
+        "scale": 1.5,
+        "incidence": 38.89
+      },
+      {
+        "id": "M1181174591R",
+        "date": "2015-03-16",
+        "scale": 1.41,
+        "incidence": 38.76
+      }
+    ],
+    "row": "165",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -5.98485,
+    "lon": -92.119,
+    "diameter": 7.0,
+    "scale": 1.0,
+    "images": [
+      {
+        "id": "M173525437L",
+        "date": "2011-10-17",
+        "scale": 0.51,
+        "incidence": 22.77
+      },
+      {
+        "id": "M1150107355L",
+        "date": "2014-03-22",
+        "scale": 1.0,
+        "incidence": 21.47
+      }
+    ],
+    "row": "171",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": -34.33,
+    "lon": -82.279,
+    "diameter": 7.2,
+    "scale": 0.76,
+    "images": [
+      {
+        "id": "M188771054R",
+        "date": "2012-04-11",
+        "scale": 0.73,
+        "incidence": 42.69
+      },
+      {
+        "id": "M1180640501R",
+        "date": "2015-03-10",
+        "scale": 0.76,
+        "incidence": 40.96
+      }
+    ],
+    "row": "173",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": -37.6664,
+    "lon": -140.266,
+    "diameter": 4.5,
+    "scale": 0.77,
+    "images": [
+      {
+        "id": "M189157045L",
+        "date": "2012-04-15",
+        "scale": 0.73,
+        "incidence": 46.89
+      },
+      {
+        "id": "M1181024108L",
+        "date": "2015-03-15",
+        "scale": 0.77,
+        "incidence": 45.4
+      }
+    ],
+    "row": "177",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 29.8329,
+    "lon": 145.564,
+    "diameter": 4.3,
+    "scale": 1.43,
+    "images": [
+      {
+        "id": "M1100251867R",
+        "date": "2012-08-22",
+        "scale": 1.43,
+        "incidence": 39.8
+      },
+      {
+        "id": "M1161500501L",
+        "date": "2014-08-01",
+        "scale": 1.3,
+        "incidence": 40.68
+      }
+    ],
+    "row": "179",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 20.8961,
+    "lon": -95.441,
+    "diameter": 10.3,
+    "scale": 1.3,
+    "images": [
+      {
+        "id": "M1132461326R",
+        "date": "2013-08-30",
+        "scale": 1.3,
+        "incidence": 24.22
+      },
+      {
+        "id": "M1178395869R",
+        "date": "2015-02-12",
+        "scale": 1.23,
+        "incidence": 21.31
+      }
+    ],
+    "row": "18",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 18.1201,
+    "lon": -157.412,
+    "diameter": 7.6,
+    "scale": 1.4,
+    "images": [
+      {
+        "id": "M1102230943L",
+        "date": "2012-09-14",
+        "scale": 1.4,
+        "incidence": 19.6
+      },
+      {
+        "id": "M1178800923L",
+        "date": "2015-02-17",
+        "scale": 1.31,
+        "incidence": 16.99
+      }
+    ],
+    "row": "181",
+    "status": "train"
+  },
+  {
+    "lat": -5.94168,
+    "lon": -16.356,
+    "diameter": 5.3,
+    "scale": 0.97,
+    "images": [
+      {
+        "id": "M1101317107R",
+        "date": "2012-09-03",
+        "scale": 0.97,
+        "incidence": 15.15
+      },
+      {
+        "id": "M1162569078R",
+        "date": "2014-08-13",
+        "scale": 0.91,
+        "incidence": 17.2
+      }
+    ],
+    "row": "185",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 17.3264,
+    "lon": -172.255,
+    "diameter": 6.7,
+    "scale": 1.36,
+    "images": [
+      {
+        "id": "M1104688164L",
+        "date": "2012-10-12",
+        "scale": 1.36,
+        "incidence": 30.64
+      },
+      {
+        "id": "M1181252382R",
+        "date": "2015-03-17",
+        "scale": 1.3,
+        "incidence": 30.42
+      }
+    ],
+    "row": "188",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -16.5659,
+    "lon": 145.004,
+    "diameter": 6.9,
+    "scale": 0.96,
+    "images": [
+      {
+        "id": "M1104974525R",
+        "date": "2012-10-15",
+        "scale": 0.91,
+        "incidence": 31.17
+      },
+      {
+        "id": "M1150911459R",
+        "date": "2014-03-31",
+        "scale": 0.96,
+        "incidence": 33.99
+      }
+    ],
+    "row": "190",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": 18.2841,
+    "lon": -15.551,
+    "diameter": 4.5,
+    "scale": 1.2,
+    "images": [
+      {
+        "id": "M1121344663L",
+        "date": "2013-04-23",
+        "scale": 1.18,
+        "incidence": 45.05
+      },
+      {
+        "id": "M1182580406L",
+        "date": "2015-04-02",
+        "scale": 1.2,
+        "incidence": 45.34
+      }
+    ],
+    "row": "192",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -3.31334,
+    "lon": -30.464,
+    "diameter": 5.7,
+    "scale": 1.02,
+    "images": [
+      {
+        "id": "M175475826L",
+        "date": "2011-11-09",
+        "scale": 0.22,
+        "incidence": 45.58
+      },
+      {
+        "id": "M1182672274L",
+        "date": "2015-04-03",
+        "scale": 1.02,
+        "incidence": 43.96
+      }
+    ],
+    "row": "196",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 17.6137,
+    "lon": -148.835,
+    "diameter": 5.9,
+    "scale": 1.27,
+    "images": [
+      {
+        "id": "M1115151270R",
+        "date": "2013-02-10",
+        "scale": 1.25,
+        "incidence": 34.61
+      },
+      {
+        "id": "M1176391783R",
+        "date": "2015-01-20",
+        "scale": 1.27,
+        "incidence": 35.85
+      }
+    ],
+    "row": "199",
+    "status": "train"
+  },
+  {
+    "lat": 29.6688,
+    "lon": -7.214,
+    "diameter": 10.2,
+    "scale": 1.45,
+    "images": [
+      {
+        "id": "M1103609283R",
+        "date": "2012-09-30",
+        "scale": 1.45,
+        "incidence": 33.27
+      },
+      {
+        "id": "M1180172700R",
+        "date": "2015-03-05",
+        "scale": 1.28,
+        "incidence": 30.55
+      }
+    ],
+    "row": "20",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": -28.343,
+    "lon": 14.6986,
+    "diameter": 6.2,
+    "scale": 0.68,
+    "images": [
+      {
+        "id": "M172826758R",
+        "date": "2011-10-09",
+        "scale": 0.43,
+        "incidence": 29.66
+      },
+      {
+        "id": "M1149402261L",
+        "date": "2014-03-14",
+        "scale": 0.68,
+        "incidence": 31.57
+      }
+    ],
+    "row": "201",
+    "status": "train"
+  },
+  {
+    "lat": 33.2581,
+    "lon": -155.104,
+    "diameter": 5.8,
+    "scale": 1.61,
+    "images": [
+      {
+        "id": "M1104573559L",
+        "date": "2012-10-11",
+        "scale": 1.61,
+        "incidence": 41.69
+      },
+      {
+        "id": "M1181146242L",
+        "date": "2015-03-16",
+        "scale": 1.42,
+        "incidence": 40.31
+      }
+    ],
+    "row": "202",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -33.596,
+    "lon": -102.892,
+    "diameter": 6.4,
+    "scale": 0.76,
+    "images": [
+      {
+        "id": "M188906908R",
+        "date": "2012-04-12",
+        "scale": 0.73,
+        "incidence": 42.78
+      },
+      {
+        "id": "M1180775566R",
+        "date": "2015-03-12",
+        "scale": 0.76,
+        "incidence": 41.01
+      }
+    ],
+    "row": "207",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -15.5757,
+    "lon": 104.861,
+    "diameter": 5.1,
+    "scale": 0.92,
+    "images": [
+      {
+        "id": "M1098166381R",
+        "date": "2012-07-29",
+        "scale": 0.91,
+        "incidence": 52.03
+      },
+      {
+        "id": "M1113481369R",
+        "date": "2013-01-22",
+        "scale": 0.92,
+        "incidence": 52.51
+      }
+    ],
+    "row": "212",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -28.0574,
+    "lon": -67.568,
+    "diameter": 8.7,
+    "scale": 0.78,
+    "images": [
+      {
+        "id": "M188678240L",
+        "date": "2012-04-10",
+        "scale": 0.77,
+        "incidence": 36.61
+      },
+      {
+        "id": "M1180548227R",
+        "date": "2015-03-09",
+        "scale": 0.78,
+        "incidence": 34.66
+      }
+    ],
+    "row": "213",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": -13.4536,
+    "lon": 158.324,
+    "diameter": 6.2,
+    "scale": 0.97,
+    "images": [
+      {
+        "id": "M1102531531R",
+        "date": "2012-09-17",
+        "scale": 0.94,
+        "incidence": 12.12
+      },
+      {
+        "id": "M1148470057R",
+        "date": "2014-03-03",
+        "scale": 0.97,
+        "incidence": 14.54
+      }
+    ],
+    "row": "214",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -9.54084,
+    "lon": 103.764,
+    "diameter": 9.0,
+    "scale": 1.0,
+    "images": [
+      {
+        "id": "M174597893L",
+        "date": "2011-10-30",
+        "scale": 0.61,
+        "incidence": 35.78
+      },
+      {
+        "id": "M1181791548R",
+        "date": "2015-03-23",
+        "scale": 1.0,
+        "incidence": 35.2
+      }
+    ],
+    "row": "217",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -40.3121,
+    "lon": 146.321,
+    "diameter": 4.4,
+    "scale": 0.66,
+    "images": [
+      {
+        "id": "M171964918R",
+        "date": "2011-09-29",
+        "scale": 0.64,
+        "incidence": 38.85
+      },
+      {
+        "id": "M1148540714L",
+        "date": "2014-03-04",
+        "scale": 0.66,
+        "incidence": 41.28
+      }
+    ],
+    "row": "218",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": 12.6737,
+    "lon": -11.15,
+    "diameter": 6.0,
+    "scale": 1.23,
+    "images": [
+      {
+        "id": "M1101281030R",
+        "date": "2012-09-03",
+        "scale": 1.23,
+        "incidence": 20.36
+      },
+      {
+        "id": "M1177841399R",
+        "date": "2015-02-06",
+        "scale": 1.14,
+        "incidence": 18.28
+      }
+    ],
+    "row": "22",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 41.1479,
+    "lon": -110.106,
+    "diameter": 14.3,
+    "scale": 1.63,
+    "images": [
+      {
+        "id": "M1104273380R",
+        "date": "2012-10-07",
+        "scale": 1.63,
+        "incidence": 46.75
+      },
+      {
+        "id": "M1180855200R",
+        "date": "2015-03-13",
+        "scale": 1.36,
+        "incidence": 44.37
+      }
+    ],
+    "row": "220",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": 33.2588,
+    "lon": -155.104,
+    "diameter": 7.3,
+    "scale": 1.6,
+    "images": [
+      {
+        "id": "M1099858862R",
+        "date": "2012-08-17",
+        "scale": 1.6,
+        "incidence": 44.54
+      },
+      {
+        "id": "M1161108950R",
+        "date": "2014-07-27",
+        "scale": 1.48,
+        "incidence": 45.18
+      }
+    ],
+    "row": "23",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -3.29782,
+    "lon": 86.9008,
+    "diameter": 5.3,
+    "scale": 1.08,
+    "images": [
+      {
+        "id": "M1100638376R",
+        "date": "2012-08-26",
+        "scale": 1.08,
+        "incidence": 22.24
+      },
+      {
+        "id": "M1177194356L",
+        "date": "2015-01-29",
+        "scale": 1.01,
+        "incidence": 22.34
+      }
+    ],
+    "row": "25",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 24.5221,
+    "lon": 102.847,
+    "diameter": 7.5,
+    "scale": 1.32,
+    "images": [
+      {
+        "id": "M1131160221R",
+        "date": "2013-08-14",
+        "scale": 1.32,
+        "incidence": 34.82
+      },
+      {
+        "id": "M1161778263R",
+        "date": "2014-08-04",
+        "scale": 1.29,
+        "incidence": 34.68
+      }
+    ],
+    "row": "29",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -26.5865,
+    "lon": -134.434,
+    "diameter": 4.8,
+    "scale": 0.86,
+    "images": [
+      {
+        "id": "M1132725274L",
+        "date": "2013-09-02",
+        "scale": 0.8,
+        "incidence": 26.94
+      },
+      {
+        "id": "M1163345115L",
+        "date": "2014-08-22",
+        "scale": 0.86,
+        "incidence": 27.17
+      }
+    ],
+    "row": "30",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 21.0355,
+    "lon": -178.462,
+    "diameter": 6.3,
+    "scale": 1.35,
+    "images": [
+      {
+        "id": "M1115343097L",
+        "date": "2013-02-12",
+        "scale": 1.32,
+        "incidence": 34.26
+      },
+      {
+        "id": "M1176583710L",
+        "date": "2015-01-22",
+        "scale": 1.35,
+        "incidence": 35.5
+      }
+    ],
+    "row": "31",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 11.5635,
+    "lon": 165.42,
+    "diameter": 11.0,
+    "scale": 1.25,
+    "images": [
+      {
+        "id": "M1120158780R",
+        "date": "2013-04-09",
+        "scale": 1.19,
+        "incidence": 30.19
+      },
+      {
+        "id": "M1181394311R",
+        "date": "2015-03-19",
+        "scale": 1.25,
+        "incidence": 30.54
+      }
+    ],
+    "row": "32",
+    "status": "test"
+  },
+  {
+    "lat": 20.2377,
+    "lon": 94.6841,
+    "diameter": 8.3,
+    "scale": 1.33,
+    "images": [
+      {
+        "id": "M1105295267R",
+        "date": "2012-10-19",
+        "scale": 1.33,
+        "incidence": 38.37
+      },
+      {
+        "id": "M1181863167L",
+        "date": "2015-03-24",
+        "scale": 1.28,
+        "incidence": 38.01
+      }
+    ],
+    "row": "34",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": 28.0922,
+    "lon": 76.7439,
+    "diameter": 5.8,
+    "scale": 1.35,
+    "images": [
+      {
+        "id": "M1116032281L",
+        "date": "2013-02-20",
+        "scale": 1.35,
+        "incidence": 33.71
+      },
+      {
+        "id": "M1177273191L",
+        "date": "2015-01-30",
+        "scale": 1.32,
+        "incidence": 34.7
+      }
+    ],
+    "row": "35",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": 26.0231,
+    "lon": -176.849,
+    "diameter": 4.2,
+    "scale": 1.39,
+    "images": [
+      {
+        "id": "M1115336106R",
+        "date": "2013-02-12",
+        "scale": 1.38,
+        "incidence": 37.65
+      },
+      {
+        "id": "M1176576718R",
+        "date": "2015-01-22",
+        "scale": 1.39,
+        "incidence": 38.93
+      }
+    ],
+    "row": "40",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 18.3244,
+    "lon": 131.436,
+    "diameter": 7.5,
+    "scale": 1.35,
+    "images": [
+      {
+        "id": "M1120386200L",
+        "date": "2013-04-12",
+        "scale": 1.32,
+        "incidence": 34.88
+      },
+      {
+        "id": "M1181621669L",
+        "date": "2015-03-22",
+        "scale": 1.35,
+        "incidence": 34.75
+      }
+    ],
+    "row": "43",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 22.1114,
+    "lon": -63.052,
+    "diameter": 9.0,
+    "scale": 1.23,
+    "images": [
+      {
+        "id": "M1121657069L",
+        "date": "2013-04-26",
+        "scale": 1.22,
+        "incidence": 49.19
+      },
+      {
+        "id": "M1182892889L",
+        "date": "2015-04-05",
+        "scale": 1.23,
+        "incidence": 49.35
+      }
+    ],
+    "row": "44",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -8.36023,
+    "lon": 94.7482,
+    "diameter": 6.0,
+    "scale": 0.99,
+    "images": [
+      {
+        "id": "M1118261988L",
+        "date": "2013-03-18",
+        "scale": 0.94,
+        "incidence": 11.66
+      },
+      {
+        "id": "M1179496822L",
+        "date": "2015-02-25",
+        "scale": 0.99,
+        "incidence": 11.17
+      }
+    ],
+    "row": "45",
+    "status": "test"
+  },
+  {
+    "lat": 34.8522,
+    "lon": -158.614,
+    "diameter": 5.2,
+    "scale": 1.52,
+    "images": [
+      {
+        "id": "M1150556636R",
+        "date": "2014-03-27",
+        "scale": 1.52,
+        "incidence": 40.82
+      },
+      {
+        "id": "M1181167558R",
+        "date": "2015-03-16",
+        "scale": 1.43,
+        "incidence": 41.08
+      }
+    ],
+    "row": "46",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 25.1307,
+    "lon": 109.244,
+    "diameter": 4.2,
+    "scale": 1.37,
+    "images": [
+      {
+        "id": "M1166445143L",
+        "date": "2014-09-27",
+        "scale": 1.29,
+        "incidence": 38.07
+      },
+      {
+        "id": "M1181770947L",
+        "date": "2015-03-23",
+        "scale": 1.37,
+        "incidence": 39.22
+      }
+    ],
+    "row": "48",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -35.6782,
+    "lon": -153.039,
+    "diameter": 6.9,
+    "scale": 0.82,
+    "images": [
+      {
+        "id": "M171564418R",
+        "date": "2011-09-25",
+        "scale": 0.59,
+        "incidence": 34.2
+      },
+      {
+        "id": "M1178757239R",
+        "date": "2015-02-16",
+        "scale": 0.82,
+        "incidence": 36.6
+      }
+    ],
+    "row": "51",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 26.0187,
+    "lon": -89.665,
+    "diameter": 5.3,
+    "scale": 1.34,
+    "images": [
+      {
+        "id": "M1150100863R",
+        "date": "2014-03-22",
+        "scale": 1.34,
+        "incidence": 30.67
+      },
+      {
+        "id": "M1180712753R",
+        "date": "2015-03-11",
+        "scale": 1.27,
+        "incidence": 31.14
+      }
+    ],
+    "row": "54",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -2.16787,
+    "lon": 82.4453,
+    "diameter": 11.0,
+    "scale": 1.1,
+    "images": [
+      {
+        "id": "M1098309025L",
+        "date": "2012-07-30",
+        "scale": 1.1,
+        "incidence": 48.39
+      },
+      {
+        "id": "M1113630818R",
+        "date": "2013-01-24",
+        "scale": 1.01,
+        "incidence": 48.9
+      }
+    ],
+    "row": "55",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": -15.2327,
+    "lon": -39.757,
+    "diameter": 4.7,
+    "scale": 0.93,
+    "images": [
+      {
+        "id": "M190858698R",
+        "date": "2012-05-05",
+        "scale": 0.93,
+        "incidence": 49.69
+      },
+      {
+        "id": "M1182728836L",
+        "date": "2015-04-03",
+        "scale": 0.9,
+        "incidence": 47.2
+      }
+    ],
+    "row": "56",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -26.0879,
+    "lon": -152.931,
+    "diameter": 5.0,
+    "scale": 0.87,
+    "images": [
+      {
+        "id": "M173919524R",
+        "date": "2011-10-22",
+        "scale": 0.6,
+        "incidence": 36.51
+      },
+      {
+        "id": "M1150505607L",
+        "date": "2014-03-26",
+        "scale": 0.87,
+        "incidence": 36.1
+      }
+    ],
+    "row": "57",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 36.5401,
+    "lon": 12.3726,
+    "diameter": 12.5,
+    "scale": 1.49,
+    "images": [
+      {
+        "id": "M1105837846R",
+        "date": "2012-10-25",
+        "scale": 1.49,
+        "incidence": 51.48
+      },
+      {
+        "id": "M1121160416R",
+        "date": "2013-04-21",
+        "scale": 1.34,
+        "incidence": 51.63
+      }
+    ],
+    "row": "58",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 44.3266,
+    "lon": 96.6663,
+    "diameter": 7.0,
+    "scale": 1.6,
+    "images": [
+      {
+        "id": "M1102916063R",
+        "date": "2012-09-22",
+        "scale": 1.6,
+        "incidence": 46.4
+      },
+      {
+        "id": "M1164161884L",
+        "date": "2014-08-31",
+        "scale": 1.45,
+        "incidence": 46.08
+      }
+    ],
+    "row": "59",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 28.2856,
+    "lon": -66.682,
+    "diameter": 10.4,
+    "scale": 1.31,
+    "images": [
+      {
+        "id": "M1129915634R",
+        "date": "2013-07-31",
+        "scale": 1.31,
+        "incidence": 47.69
+      },
+      {
+        "id": "M1160532378L",
+        "date": "2014-07-20",
+        "scale": 1.26,
+        "incidence": 47.24
+      }
+    ],
+    "row": "60",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 39.7057,
+    "lon": 153.872,
+    "diameter": 11.2,
+    "scale": 1.53,
+    "images": [
+      {
+        "id": "M1104909108L",
+        "date": "2012-10-15",
+        "scale": 1.53,
+        "incidence": 48.49
+      },
+      {
+        "id": "M1135538524L",
+        "date": "2013-10-04",
+        "scale": 1.45,
+        "incidence": 47.45
+      }
+    ],
+    "row": "61",
+    "status": "train"
+  },
+  {
+    "lat": 45.4555,
+    "lon": -157.989,
+    "diameter": 5.1,
+    "scale": 1.72,
+    "images": [
+      {
+        "id": "M1104587577R",
+        "date": "2012-10-11",
+        "scale": 1.72,
+        "incidence": 51.61
+      },
+      {
+        "id": "M1150556847R",
+        "date": "2014-03-27",
+        "scale": 1.6,
+        "incidence": 49.06
+      }
+    ],
+    "row": "62",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 33.8495,
+    "lon": 34.2784,
+    "diameter": 10.5,
+    "scale": 1.45,
+    "images": [
+      {
+        "id": "M1103337772L",
+        "date": "2012-09-26",
+        "scale": 1.45,
+        "incidence": 35.81
+      },
+      {
+        "id": "M1164581951R",
+        "date": "2014-09-05",
+        "scale": 1.3,
+        "incidence": 36.11
+      }
+    ],
+    "row": "63",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": -10.9894,
+    "lon": -154.565,
+    "diameter": 5.5,
+    "scale": 1.04,
+    "images": [
+      {
+        "id": "M1119895591R",
+        "date": "2013-04-06",
+        "scale": 0.94,
+        "incidence": 28.3
+      },
+      {
+        "id": "M1150520142L",
+        "date": "2014-03-27",
+        "scale": 1.04,
+        "incidence": 26.86
+      }
+    ],
+    "row": "65",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -50.1529,
+    "lon": 101.984,
+    "diameter": 13.0,
+    "scale": 0.63,
+    "images": [
+      {
+        "id": "M143962466L",
+        "date": "2010-11-09",
+        "scale": 0.63,
+        "incidence": 59.25
+      },
+      {
+        "id": "M1151174196R",
+        "date": "2014-04-03",
+        "scale": 0.59,
+        "incidence": 59.06
+      }
+    ],
+    "row": "66",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 42.595,
+    "lon": -102.222,
+    "diameter": 16.0,
+    "scale": 1.64,
+    "images": [
+      {
+        "id": "M1101866147R",
+        "date": "2012-09-09",
+        "scale": 1.64,
+        "incidence": 44.18
+      },
+      {
+        "id": "M1132496422R",
+        "date": "2013-08-30",
+        "scale": 1.54,
+        "incidence": 44.28
+      }
+    ],
+    "row": "67",
+    "status": "test"
+  },
+  {
+    "lat": 27.8496,
+    "lon": -69.11,
+    "diameter": 10.5,
+    "scale": 1.32,
+    "images": [
+      {
+        "id": "M1119342322L",
+        "date": "2013-03-31",
+        "scale": 1.32,
+        "incidence": 32.41
+      },
+      {
+        "id": "M1165257994R",
+        "date": "2014-09-13",
+        "scale": 1.26,
+        "incidence": 32.89
+      }
+    ],
+    "row": "68",
+    "status": "train"
+  },
+  {
+    "lat": 48.1147,
+    "lon": -173.1,
+    "diameter": 7.0,
+    "scale": 1.61,
+    "images": [
+      {
+        "id": "M1117673573R",
+        "date": "2013-03-11",
+        "scale": 1.57,
+        "incidence": 47.34
+      },
+      {
+        "id": "M1132958261L",
+        "date": "2013-09-04",
+        "scale": 1.61,
+        "incidence": 49.31
+      }
+    ],
+    "row": "69",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": 23.1055,
+    "lon": -149.931,
+    "diameter": 10.8,
+    "scale": 1.48,
+    "images": [
+      {
+        "id": "M1104538070R",
+        "date": "2012-10-10",
+        "scale": 1.48,
+        "incidence": 33.63
+      },
+      {
+        "id": "M1165784274R",
+        "date": "2014-09-19",
+        "scale": 1.39,
+        "incidence": 32.36
+      }
+    ],
+    "row": "70",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 29.2322,
+    "lon": 90.5226,
+    "diameter": 8.7,
+    "scale": 1.36,
+    "images": [
+      {
+        "id": "M1120656220R",
+        "date": "2013-04-15",
+        "scale": 1.36,
+        "incidence": 42.66
+      },
+      {
+        "id": "M1166565879L",
+        "date": "2014-09-28",
+        "scale": 1.3,
+        "incidence": 42.08
+      }
+    ],
+    "row": "71",
+    "status": "validation"
+  },
+  {
+    "lat": 19.3614,
+    "lon": 156.797,
+    "diameter": 10.3,
+    "scale": 1.41,
+    "images": [
+      {
+        "id": "M1120215760R",
+        "date": "2013-04-10",
+        "scale": 1.32,
+        "incidence": 34.01
+      },
+      {
+        "id": "M1150840996R",
+        "date": "2014-03-30",
+        "scale": 1.41,
+        "incidence": 33.12
+      }
+    ],
+    "row": "72",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": -9.10216,
+    "lon": 168.335,
+    "diameter": 5.5,
+    "scale": 1.02,
+    "images": [
+      {
+        "id": "M1120137074L",
+        "date": "2013-04-09",
+        "scale": 0.93,
+        "incidence": 30.28
+      },
+      {
+        "id": "M1150762149L",
+        "date": "2014-03-29",
+        "scale": 1.02,
+        "incidence": 29.16
+      }
+    ],
+    "row": "73",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 26.9562,
+    "lon": -151.82,
+    "diameter": 4.4,
+    "scale": 1.53,
+    "images": [
+      {
+        "id": "M1104552268L",
+        "date": "2012-10-10",
+        "scale": 1.53,
+        "incidence": 36.58
+      },
+      {
+        "id": "M1165798401L",
+        "date": "2014-09-19",
+        "scale": 1.43,
+        "incidence": 35.16
+      }
+    ],
+    "row": "75",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -15.8457,
+    "lon": -130.088,
+    "diameter": 4.5,
+    "scale": 0.94,
+    "images": [
+      {
+        "id": "M1119732153L",
+        "date": "2013-04-04",
+        "scale": 0.86,
+        "incidence": 29.2
+      },
+      {
+        "id": "M1150356339L",
+        "date": "2014-03-25",
+        "scale": 0.94,
+        "incidence": 27.97
+      }
+    ],
+    "row": "76",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": 40.0224,
+    "lon": 105.632,
+    "diameter": 5.6,
+    "scale": 1.57,
+    "images": [
+      {
+        "id": "M1102859017R",
+        "date": "2012-09-21",
+        "scale": 1.57,
+        "incidence": 41.62
+      },
+      {
+        "id": "M1164105062R",
+        "date": "2014-08-31",
+        "scale": 1.43,
+        "incidence": 41.46
+      }
+    ],
+    "row": "77",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 29.2555,
+    "lon": -135.823,
+    "diameter": 4.9,
+    "scale": 1.56,
+    "images": [
+      {
+        "id": "M1102087866L",
+        "date": "2012-09-12",
+        "scale": 1.56,
+        "incidence": 30.98
+      },
+      {
+        "id": "M1163336867R",
+        "date": "2014-08-22",
+        "scale": 1.47,
+        "incidence": 30.99
+      }
+    ],
+    "row": "81",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": -8.32763,
+    "lon": -148.135,
+    "diameter": 4.8,
+    "scale": 1.06,
+    "images": [
+      {
+        "id": "M189214811R",
+        "date": "2012-04-16",
+        "scale": 1.04,
+        "incidence": 29.56
+      },
+      {
+        "id": "M1150477499R",
+        "date": "2014-03-26",
+        "scale": 1.06,
+        "incidence": 25.64
+      }
+    ],
+    "row": "82",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 33.2577,
+    "lon": -155.104,
+    "diameter": 5.8,
+    "scale": 1.61,
+    "images": [
+      {
+        "id": "M1104573559L",
+        "date": "2012-10-11",
+        "scale": 1.61,
+        "incidence": 41.69
+      },
+      {
+        "id": "M1150535269L",
+        "date": "2014-03-27",
+        "scale": 1.5,
+        "incidence": 39.84
+      }
+    ],
+    "row": "83",
+    "status": "validation"
+  },
+  {
+    "lat": -3.26531,
+    "lon": 176.256,
+    "diameter": 4.5,
+    "scale": 1.1,
+    "images": [
+      {
+        "id": "M1120087492L",
+        "date": "2013-04-08",
+        "scale": 1.02,
+        "incidence": 27.96
+      },
+      {
+        "id": "M1150712448L",
+        "date": "2014-03-29",
+        "scale": 1.1,
+        "incidence": 26.93
+      }
+    ],
+    "row": "84",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": -25.35,
+    "lon": 71.4481,
+    "diameter": 5.4,
+    "scale": 0.86,
+    "images": [
+      {
+        "id": "M1103103209L",
+        "date": "2012-09-24",
+        "scale": 0.83,
+        "incidence": 24.61
+      },
+      {
+        "id": "M1164355432R",
+        "date": "2014-09-03",
+        "scale": 0.86,
+        "incidence": 24.58
+      }
+    ],
+    "row": "85",
+    "status": "train"
+  },
+  {
+    "lat": 43.5307,
+    "lon": 25.335,
+    "diameter": 5.2,
+    "scale": 1.55,
+    "images": [
+      {
+        "id": "M1103394696R",
+        "date": "2012-09-27",
+        "scale": 1.55,
+        "incidence": 46.25
+      },
+      {
+        "id": "M1164638683R",
+        "date": "2014-09-06",
+        "scale": 1.37,
+        "incidence": 45.72
+      }
+    ],
+    "row": "86",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 31.1932,
+    "lon": 175.216,
+    "diameter": 4.5,
+    "scale": 1.43,
+    "images": [
+      {
+        "id": "M1135396581R",
+        "date": "2013-10-02",
+        "scale": 1.43,
+        "incidence": 39.1
+      },
+      {
+        "id": "M1166011508R",
+        "date": "2014-09-22",
+        "scale": 1.37,
+        "incidence": 39.15
+      }
+    ],
+    "row": "89",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 50.2702,
+    "lon": 102.893,
+    "diameter": 5.9,
+    "scale": 1.66,
+    "images": [
+      {
+        "id": "M1102873068R",
+        "date": "2012-09-21",
+        "scale": 1.66,
+        "incidence": 52.03
+      },
+      {
+        "id": "M1164119080L",
+        "date": "2014-08-31",
+        "scale": 1.5,
+        "incidence": 51.56
+      }
+    ],
+    "row": "9",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": 2.27394,
+    "lon": 142.506,
+    "diameter": 4.5,
+    "scale": 1.22,
+    "images": [
+      {
+        "id": "M1120307742R",
+        "date": "2013-04-11",
+        "scale": 1.12,
+        "incidence": 30.47
+      },
+      {
+        "id": "M1150933186L",
+        "date": "2014-03-31",
+        "scale": 1.22,
+        "incidence": 29.3
+      }
+    ],
+    "row": "91",
+    "status": "registration or crop rejected"
+  },
+  {
+    "lat": 38.0375,
+    "lon": 88.9654,
+    "diameter": 5.0,
+    "scale": 1.52,
+    "images": [
+      {
+        "id": "M1118312647R",
+        "date": "2013-03-19",
+        "scale": 1.46,
+        "incidence": 36.69
+      },
+      {
+        "id": "M1148940885R",
+        "date": "2014-03-08",
+        "scale": 1.52,
+        "incidence": 36.86
+      }
+    ],
+    "row": "92",
+    "status": "excluded after screening"
+  },
+  {
+    "lat": 23.3752,
+    "lon": 153.428,
+    "diameter": 5.2,
+    "scale": 1.3,
+    "images": [
+      {
+        "id": "M1135545983L",
+        "date": "2013-10-04",
+        "scale": 1.3,
+        "incidence": 34.82
+      },
+      {
+        "id": "M1166160879R",
+        "date": "2014-09-24",
+        "scale": 1.23,
+        "incidence": 35.1
+      }
+    ],
+    "row": "94",
+    "status": "excluded after screening"
+  }
+]

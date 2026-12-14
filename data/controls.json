@@ -1,0 +1,182 @@
+[
+  {
+    "site": "67",
+    "control": "Global",
+    "proposals": 0
+  },
+  {
+    "site": "67",
+    "control": "Gradient",
+    "proposals": 0
+  },
+  {
+    "site": "67",
+    "control": "Shadow edge",
+    "proposals": 0
+  },
+  {
+    "site": "14",
+    "control": "Global",
+    "proposals": 0
+  },
+  {
+    "site": "14",
+    "control": "Gradient",
+    "proposals": 1
+  },
+  {
+    "site": "14",
+    "control": "Shadow edge",
+    "proposals": 6
+  },
+  {
+    "site": "32",
+    "control": "Global",
+    "proposals": 0
+  },
+  {
+    "site": "32",
+    "control": "Gradient",
+    "proposals": 0
+  },
+  {
+    "site": "32",
+    "control": "Shadow edge",
+    "proposals": 0
+  },
+  {
+    "site": "68",
+    "control": "Global",
+    "proposals": 0
+  },
+  {
+    "site": "68",
+    "control": "Gradient",
+    "proposals": 0
+  },
+  {
+    "site": "68",
+    "control": "Shadow edge",
+    "proposals": 0
+  },
+  {
+    "site": "71",
+    "control": "Global",
+    "proposals": 0
+  },
+  {
+    "site": "71",
+    "control": "Gradient",
+    "proposals": 0
+  },
+  {
+    "site": "71",
+    "control": "Shadow edge",
+    "proposals": 3
+  },
+  {
+    "site": "181",
+    "control": "Global",
+    "proposals": 0
+  },
+  {
+    "site": "181",
+    "control": "Gradient",
+    "proposals": 0
+  },
+  {
+    "site": "181",
+    "control": "Shadow edge",
+    "proposals": 0
+  },
+  {
+    "site": "201",
+    "control": "Global",
+    "proposals": 0
+  },
+  {
+    "site": "201",
+    "control": "Gradient",
+    "proposals": 0
+  },
+  {
+    "site": "201",
+    "control": "Shadow edge",
+    "proposals": 2
+  },
+  {
+    "site": "45",
+    "control": "Global",
+    "proposals": 0
+  },
+  {
+    "site": "45",
+    "control": "Gradient",
+    "proposals": 0
+  },
+  {
+    "site": "45",
+    "control": "Shadow edge",
+    "proposals": 0
+  },
+  {
+    "site": "199",
+    "control": "Global",
+    "proposals": 0
+  },
+  {
+    "site": "199",
+    "control": "Gradient",
+    "proposals": 0
+  },
+  {
+    "site": "199",
+    "control": "Shadow edge",
+    "proposals": 1
+  },
+  {
+    "site": "83",
+    "control": "Global",
+    "proposals": 0
+  },
+  {
+    "site": "83",
+    "control": "Gradient",
+    "proposals": 0
+  },
+  {
+    "site": "83",
+    "control": "Shadow edge",
+    "proposals": 1
+  },
+  {
+    "site": "61",
+    "control": "Global",
+    "proposals": 0
+  },
+  {
+    "site": "61",
+    "control": "Gradient",
+    "proposals": 0
+  },
+  {
+    "site": "61",
+    "control": "Shadow edge",
+    "proposals": 2
+  },
+  {
+    "site": "85",
+    "control": "Global",
+    "proposals": 0
+  },
+  {
+    "site": "85",
+    "control": "Gradient",
+    "proposals": 0
+  },
+  {
+    "site": "85",
+    "control": "Shadow edge",
+    "proposals": 9
+  }
+]
