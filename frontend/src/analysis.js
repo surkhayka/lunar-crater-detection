@@ -121,8 +121,8 @@ export function analyze(cv, before, after, w, h, prepared = false) {
     cv.dilate(change, maximum, kernel(25));
     const peaks = maximum.data32F;
     const points = [];
-    for (let y = 48; y < h - 48; y++)
-      for (let x = 48; x < w - 48; x++) {
+    for (let y = 48; y <= h - 48; y++)
+      for (let x = 48; x <= w - 48; x++) {
         const i = y * w + x;
         if (values[i] > Math.max(0.075, 4 * median) && values[i] === peaks[i])
           points.push({ x, y, strength: values[i] });
