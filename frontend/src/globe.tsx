@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Minus, Plus, RotateCcw } from "lucide-react";
+import { Minus, Plus, RotateCcw, MousePointer2 } from "lucide-react";
 import type { Site } from "./main";
 export function Globe({
   sites,
@@ -14,7 +14,7 @@ export function Globe({
   const buttons = useRef<(HTMLButtonElement | null)[]>([]);
   const [failed, fail] = useState(false);
   const controls = useRef({
-    focus: (_s: Site) => {},
+    focus: (_s: Site, _reset = false) => {},
     zoom: (_k: number) => {},
   });
   useEffect(() => {
@@ -66,6 +66,14 @@ export function Globe({
         let lon = current.lon + 12,
           lat = current.lat - 6,
           frame = 0;
+        let scheduled = 0;
+        function schedule() {
+          if (!scheduled)
+            scheduled = requestAnimationFrame(() => {
+              scheduled = 0;
+              draw();
+            });
+        }
         function draw() {
           moon.rotation.set(lat * rad, -lon * rad, 0, "XYZ");
           if (document.hidden) return;
@@ -74,8 +82,9 @@ export function Globe({
             const btn = buttons.current[i];
             if (!btn) return;
             const v = p.clone().applyQuaternion(moon.quaternion);
-            btn.hidden = v.z < 1 / camera.position.z;
+            const behind = v.z < 1 / camera.position.z;
             v.project(camera);
+            btn.hidden = behind || Math.abs(v.x) > 0.98 || Math.abs(v.y) > 0.98;
             btn.style.left = (v.x + 1) * 50 + "%";
             btn.style.top = (1 - v.y) * 50 + "%";
           });
@@ -92,32 +101,82 @@ export function Globe({
         const observer = new ResizeObserver(resize);
         observer.observe(el);
         const canvas = renderer.domElement;
+        const pointers = new Map<number, PointerEvent>();
+        function separation() {
+          const [a, b] = pointers.values();
+          return Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
+        }
         canvas.onpointerdown = (e) => {
           cancelAnimationFrame(frame);
+          pointers.set(e.pointerId, e);
           canvas.setPointerCapture(e.pointerId);
         };
+        canvas.onlostpointercapture = (e) => pointers.delete(e.pointerId);
         canvas.onpointermove = (e) => {
-          if (canvas.hasPointerCapture(e.pointerId)) {
-            lon -= e.movementX * 0.22;
-            lat = Math.max(-89, Math.min(89, lat + e.movementY * 0.22));
-            draw();
+          const prev = pointers.get(e.pointerId);
+          if (!prev) return;
+          const distance = pointers.size === 2 ? separation() : 0;
+          pointers.set(e.pointerId, e);
+          if (distance) {
+            zoom((distance - separation()) * 0.005);
+            return;
           }
+          const sensitivity =
+            (110 * (camera.position.z - 1)) /
+            2.55 /
+            Math.min(canvas.clientHeight, canvas.clientWidth);
+          lon -= (e.clientX - prev.clientX) * sensitivity;
+          lat = Math.max(
+            -89,
+            Math.min(89, lat + (e.clientY - prev.clientY) * sensitivity),
+          );
+          schedule();
         };
+        let highRes: import("three").Texture | undefined;
         function zoom(k: number) {
           camera.position.z = Math.max(
             1.65,
             Math.min(5, camera.position.z + k),
           );
-          draw();
+          if (
+            camera.position.z < 3 &&
+            !highRes &&
+            renderer.capabilities.maxTextureSize >= 4096
+          ) {
+            highRes = new T.TextureLoader().load("./moon-4k.jpg", (detail) => {
+              if (stopped) {
+                detail.dispose();
+                return;
+              }
+              detail.colorSpace = T.SRGBColorSpace;
+              material.map = material.bumpMap = detail;
+              tex.dispose();
+              schedule();
+            });
+          }
+          schedule();
         }
         canvas.onwheel = (e) => {
           e.preventDefault();
-          zoom(Math.sign(e.deltaY) * 0.18);
+          const pixels =
+            e.deltaY *
+            (e.deltaMode === 1
+              ? 16
+              : e.deltaMode === 2
+                ? canvas.clientHeight
+                : 1);
+          zoom(
+            Math.max(
+              -0.35,
+              Math.min(0.35, pixels * (e.ctrlKey ? 0.025 : 0.0025)),
+            ),
+          );
         };
         controls.current = {
           zoom,
-          focus: (s) => {
+          focus: (s, reset = false) => {
             cancelAnimationFrame(frame);
+            if (reset) camera.position.z = 3.55;
             const from = lon,
               base = lat,
               start = performance.now(),
@@ -139,8 +198,10 @@ export function Globe({
           document.removeEventListener("visibilitychange", draw);
           observer.disconnect();
           cancelAnimationFrame(frame);
+          cancelAnimationFrame(scheduled);
           geometry.dispose();
           material.dispose();
+          highRes?.dispose();
           tex.dispose();
           renderer.dispose();
           canvas.remove();
@@ -153,50 +214,63 @@ export function Globe({
     };
   }, [sites]);
   return (
-    <section className="planet" ref={ref}>
-      {failed && (
-        <img className="fallback" src="./moon.jpg" alt="Lunar surface map" />
-      )}
-      {sites.map((s, i) => (
-        <button
-          key={s.id}
-          title={s.name}
-          aria-label={s.name}
-          hidden={!failed}
-          ref={(b) => {
-            buttons.current[i] = b;
-          }}
-          className={"pin " + (current === s ? "chosen" : "")}
-          style={
-            failed
-              ? {
-                  left: (s.lon + 180) / 3.6 + "%",
-                  top: (90 - s.lat) / 1.8 + "%",
-                }
-              : {}
-          }
-          onClick={() => select(s)}
-        />
-      ))}
+    <>
+      <section className="planet" ref={ref} aria-label="Interactive lunar map">
+        {failed && (
+          <img className="fallback" src="./moon.jpg" alt="Lunar surface map" />
+        )}
+        {sites.map((s, i) => (
+          <button
+            key={s.id}
+            title={s.name}
+            aria-label={s.name}
+            hidden={!failed}
+            ref={(b) => {
+              buttons.current[i] = b;
+            }}
+            className={"pin " + (current === s ? "chosen" : "")}
+            style={
+              failed
+                ? {
+                    left: (s.lon + 180) / 3.6 + "%",
+                    top: (90 - s.lat) / 1.8 + "%",
+                  }
+                : {}
+            }
+            onClick={() => {
+              controls.current.focus(s);
+              select(s);
+            }}
+          />
+        ))}
+      </section>
       {!failed && (
-        <div className="tools">
-          {[Plus, Minus, RotateCcw].map((Icon, i) => (
-            <button
-              key={i}
-              aria-label={["Zoom in", "Zoom out", "Recenter"][i]}
-              onClick={() => {
-                if (i === 2) {
-                  controls.current.zoom(10);
-                  controls.current.zoom(-1.45);
-                  controls.current.focus(current);
-                } else controls.current.zoom(i ? 0.35 : -0.35);
-              }}
-            >
-              <Icon />
-            </button>
-          ))}
+        <div className="mapbar">
+          <div className="hint">
+            <MousePointer2 />
+            <span>Drag to rotate · Scroll to zoom</span>
+          </div>
+          <div className="tools">
+            {[Minus, Plus, RotateCcw].map((Icon, i) => {
+              const label = ["Zoom out", "Zoom in", "Recenter"][i];
+              return (
+                <button
+                  key={label}
+                  aria-label={label}
+                  title={label}
+                  onClick={() =>
+                    i === 2
+                      ? controls.current.focus(current, true)
+                      : controls.current.zoom(i ? -0.35 : 0.35)
+                  }
+                >
+                  <Icon />
+                </button>
+              );
+            })}
+          </div>
         </div>
       )}
-    </section>
+    </>
   );
 }

@@ -114,6 +114,30 @@ export function Workspace({ site }: { site?: Site }) {
     move([0, 0]);
     pick(-1);
   }
+  // Express translation in viewport units so resizing keeps both dates aligned.
+  function position(next: number, x: number, y: number) {
+    const limit = (next - 1) / 2;
+    const bound = (v: number) => Math.min(limit, Math.max(-limit, v));
+    scale(next);
+    move([bound(x), bound(y)]);
+  }
+  function magnify(factor: number) {
+    const next = Math.max(1, Math.min(8, zoom * factor));
+    position(next, (offset[0] * next) / zoom, (offset[1] * next) / zoom);
+  }
+  function inspect(i: number) {
+    if (!result || !pair) return;
+    const p = result.candidates[i];
+    pick(i);
+    show("Detections");
+    position(3, (0.5 - p.x / pair.w) * 3, (0.5 - p.y / pair.h) * 3);
+    document
+      .querySelector(".results .row:nth-child(" + (i + 1) + ")")
+      ?.scrollIntoView({ block: "nearest" });
+    if (matchMedia("(max-width:850px)").matches)
+      view.current?.scrollIntoView({ block: "center" });
+  }
+  const transform = `translate(${offset[0] * 100}%,${offset[1] * 100}%) scale(${zoom})`;
   function load(p: Pair) {
     setPair(p);
     setSources(p.images.map((im) => raster(im, p)));
@@ -249,18 +273,26 @@ export function Workspace({ site }: { site?: Site }) {
             }
           }}
         >
-          {["Before", "After"].map((v, i) => (
-            <fieldset key={v}>
-              <legend>{v}</legend>
-              <input
-                type="file"
-                required
-                name={String(i)}
-                accept="image/jpeg,image/png"
-              />
-              <input aria-label={v + " date"} type="date" name={"d" + i} />
-            </fieldset>
-          ))}
+          <div className="uploads">
+            {["Before", "After"].map((v, i) => (
+              <fieldset key={v}>
+                <legend>{v}</legend>
+                <label>
+                  Observation image
+                  <input
+                    type="file"
+                    required
+                    name={String(i)}
+                    accept="image/jpeg,image/png"
+                  />
+                </label>
+                <label>
+                  Acquisition date (optional)
+                  <input aria-label={v + " date"} type="date" name={"d" + i} />
+                </label>
+              </fieldset>
+            ))}
+          </div>
           <label>
             After image scale (optional, m/px){" "}
             <input name="meters" type="number" min=".001" step="any" />
@@ -286,11 +318,9 @@ export function Workspace({ site }: { site?: Site }) {
               <button
                 key={i}
                 aria-label={["Zoom out", "Zoom in", "Fit"][i]}
-                onClick={() =>
-                  i === 2
-                    ? reset()
-                    : scale(Math.min(8, Math.max(1, zoom * (i ? 1.3 : 0.77))))
-                }
+                disabled={(i === 0 && zoom === 1) || (i === 1 && zoom === 8)}
+                title={["Zoom out", "Zoom in", "Fit image"][i]}
+                onClick={() => (i === 2 ? reset() : magnify(i ? 1.3 : 1 / 1.3))}
               >
                 <Icon />
               </button>
@@ -299,7 +329,7 @@ export function Workspace({ site }: { site?: Site }) {
         </div>
         {pair && (
           <div
-            className="frame"
+            className={zoom > 1 ? "frame pan" : "frame"}
             ref={view}
             style={
               {
@@ -312,7 +342,11 @@ export function Workspace({ site }: { site?: Site }) {
             }
             onPointerMove={(e) => {
               if (e.currentTarget.hasPointerCapture(e.pointerId))
-                move(([x, y]) => [x + e.movementX, y + e.movementY]);
+                position(
+                  zoom,
+                  offset[0] + e.movementX / e.currentTarget.clientWidth,
+                  offset[1] + e.movementY / e.currentTarget.clientHeight,
+                );
             }}
           >
             {sources.map((src, i) => {
@@ -343,14 +377,7 @@ export function Workspace({ site }: { site?: Site }) {
                       src={src}
                       alt={dates[i] || mode}
                       style={{
-                        transform:
-                          "translate(" +
-                          offset[0] +
-                          "px," +
-                          offset[1] +
-                          "px) scale(" +
-                          zoom +
-                          ")",
+                        transform,
                       }}
                     />
                   </div>
@@ -377,6 +404,11 @@ export function Workspace({ site }: { site?: Site }) {
                 (mode === "Compare" ||
                   (mode === "Blink" && i === Number(blink))) && (
                   <code key={i} className={"date d" + i}>
+                    {v === dates[i] && v.includes("-")
+                      ? i
+                        ? "After · "
+                        : "Before · "
+                      : ""}
                     {v}
                   </code>
                 ),
@@ -384,19 +416,16 @@ export function Workspace({ site }: { site?: Site }) {
             <div
               className="overlay"
               style={{
-                transform:
-                  "translate(" +
-                  offset[0] +
-                  "px," +
-                  offset[1] +
-                  "px) scale(" +
-                  zoom +
-                  ")",
+                transform,
               }}
             >
               {mode === "Detections" &&
                 result?.candidates.map((p, i) => (
-                  <span
+                  <button
+                    aria-label={"Inspect change " + (i + 1)}
+                    aria-pressed={selected === i}
+                    onPointerDown={(e) => e.stopPropagation()}
+                    onClick={() => inspect(i)}
                     className={"marker " + (i === selected ? "picked" : "")}
                     key={i}
                     style={{
@@ -405,8 +434,8 @@ export function Workspace({ site }: { site?: Site }) {
                       transform: "translate(-50%,-50%) scale(" + 1 / zoom + ")",
                     }}
                   >
-                    {i + 1}
-                  </span>
+                    <span>{i + 1}</span>
+                  </button>
                 ))}
               {site && truth && (
                 <span
@@ -431,6 +460,7 @@ export function Workspace({ site }: { site?: Site }) {
               <button
                 disabled={!result && !["Compare", "Blink"].includes(m)}
                 key={m}
+                aria-pressed={mode === m}
                 className={m === mode ? "on" : ""}
                 onClick={() => show(m)}
               >
@@ -442,50 +472,64 @@ export function Workspace({ site }: { site?: Site }) {
       </div>
       <aside>
         <h2>Impact analysis</h2>
-        {site ? (
-          <>
-            <code>{coords(site)}</code>
-            {site.images.map((m, i) => (
-              <a
-                className="source"
-                key={i}
-                href={
-                  "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/" +
-                  m.id +
-                  "C"
-                }
+        <details
+          key={result ? "results" : "input"}
+          open={!result}
+          className="metadata"
+        >
+          <summary>{site ? "Observation details" : "Upload details"}</summary>
+          <div>
+            {" "}
+            {site ? (
+              <>
+                <code>{coords(site)}</code>
+                {site.images.map((m, i) => (
+                  <a
+                    className="source"
+                    key={i}
+                    href={
+                      "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/" +
+                      m.id +
+                      "C"
+                    }
+                  >
+                    {m.date} · {m.id} ↗
+                  </a>
+                ))}
+              </>
+            ) : (
+              <button
+                onClick={() => {
+                  cancel();
+                  setStatus("");
+                  setPair(undefined);
+                  setResult(undefined);
+                  fail("");
+                  reset();
+                  show("Compare");
+                }}
               >
-                {m.date} · {m.id} ↗
-              </a>
-            ))}
-          </>
-        ) : (
-          <button
-            onClick={() => {
-              cancel();
-              setStatus("");
-              setPair(undefined);
-              setResult(undefined);
-              fail("");
-              reset();
-              show("Compare");
-            }}
-          >
-            Choose another pair
-          </button>
-        )}
-        {quality && (
-          <p>
-            {site ? "Archive alignment" : "Alignment"} · {quality.matches}{" "}
-            matches · {quality.error.toFixed(2)} px median error
-          </p>
-        )}
+                Choose another pair
+              </button>
+            )}
+            {quality && (
+              <p>
+                {site ? "Archive alignment" : "Alignment"} · {quality.matches}{" "}
+                matches · {quality.error.toFixed(2)} px median error
+              </p>
+            )}
+          </div>
+        </details>
         {status ? (
           <button className="primary" disabled={!pair} onClick={cancel}>
             {status} {pair && "Cancel"}
           </button>
         ) : (
-          <button className="primary" disabled={!pair} onClick={run}>
+          <button
+            className={result ? "rerun" : "primary"}
+            disabled={!pair}
+            onClick={run}
+          >
             <ScanLine />
             {result ? "Run again" : "Run analysis"}
           </button>
@@ -508,6 +552,9 @@ export function Workspace({ site }: { site?: Site }) {
               </label>
             )}
             <h3>{result.candidates.length} candidates</h3>
+            {!result.candidates.length && (
+              <p>No changes passed the detection threshold.</p>
+            )}
             {point && (
               <>
                 <small>BEFORE / AFTER</small>
@@ -535,16 +582,8 @@ export function Workspace({ site }: { site?: Site }) {
                 <button
                   key={i}
                   className={"row " + (i === selected ? "active" : "")}
-                  onClick={() => {
-                    pick(i);
-                    show("Detections");
-                    scale(3);
-                    const box = view.current!;
-                    move([
-                      (0.5 - p.x / pair.w) * box.clientWidth * 3,
-                      (0.5 - p.y / pair.h) * box.clientHeight * 3,
-                    ]);
-                  }}
+                  aria-pressed={selected === i}
+                  onClick={() => inspect(i)}
                 >
                   Candidate {i + 1}
                   <code>
@@ -555,7 +594,7 @@ export function Workspace({ site }: { site?: Site }) {
                 </button>
               ))}
             </div>
-            <div className="row">
+            <div className="row exports">
               <button onClick={() => exportFile(false)}>Export JSON</button>
               <button onClick={() => exportFile(true)}>Export CSV</button>
             </div>

@@ -10,8 +10,9 @@ import {
   BookOpen,
   MapPin,
   Search,
-  MousePointer2,
   Orbit,
+  X,
+  Check,
 } from "lucide-react";
 import "./style.css";
 export type Site = {
@@ -47,47 +48,65 @@ function Explorer({
   select: (s: Site) => void;
 }) {
   const [query, search] = useState("");
+  function selectMarker(s: Site) {
+    search("");
+    select(s);
+    requestAnimationFrame(() => {
+      const active = document.querySelector<HTMLElement>(".site.active");
+      if (active?.parentElement) {
+        const list = active.parentElement;
+        list.scrollTop =
+          active.offsetTop - (list.clientHeight - active.offsetHeight) / 2;
+      }
+    });
+  }
   const list = sites.filter((s) =>
     [s.name, coords(s), year(s), ...s.images.map((i) => i.id)]
       .join(" ")
       .toLowerCase()
-      .includes(query.toLowerCase()),
+      .includes(query.trim().toLowerCase()),
   );
   return (
     <main className="explore">
       <div className="space">
         <div className="intro">
-          <small>
-            <i /> LROC ARCHIVE
-          </small>
           <h1>Lunar explorer</h1>
+          <div className="location" aria-live="polite">
+            <MapPin />
+            <span>
+              {current.name}
+              <code>{coords(current)}</code>
+            </span>
+          </div>
         </div>
-        <Globe sites={sites} current={current} select={select} />
-        <div className="location">
-          <MapPin />
-          {coords(current)}
-        </div>
-        <div className="hint">
-          <MousePointer2 /> Drag to rotate · Scroll to zoom
-        </div>
+        <Globe sites={sites} current={current} select={selectMarker} />
       </div>
       <aside>
         <div className="row">
           <h2>Observation sites</h2>
-          <code>{sites.length}</code>
+          <code aria-live="polite">
+            {list.length} / {sites.length}
+          </code>
         </div>
-        <label className="search">
+        <div className="search">
           <Search />
           <input
-            placeholder="Search sites, dates or image IDs"
+            aria-label="Search observation sites"
+            placeholder="Search sites, years or image IDs"
             value={query}
             onChange={(e) => search(e.target.value)}
           />
-        </label>
+          {query && (
+            <button aria-label="Clear search" onClick={() => search("")}>
+              <X />
+            </button>
+          )}
+        </div>
         <div className="sites">
           {list.map((s) => (
             <button
               key={s.id}
+              aria-pressed={s === current}
               className={s === current ? "site active" : "site"}
               onClick={() => select(s)}
             >
@@ -98,14 +117,17 @@ function Explorer({
                   {year(s)} · {s.scale} m/px
                 </em>
               </span>
-              <b />
+              {s === current && <Check />}
             </button>
           ))}
           {!list.length && <p>No matching observations.</p>}
         </div>
-        <a className="primary" href={"#compare/" + current.id}>
-          Compare images <ArrowRight />
-        </a>
+        <div className="launch">
+          <a className="primary" href={"#compare/" + current.id}>
+            Compare images <span>NAC {current.id.padStart(3, "0")}</span>
+            <ArrowRight />
+          </a>
+        </div>
       </aside>
     </main>
   );
@@ -119,7 +141,12 @@ function App() {
   const [route, go] = useState(location.hash);
   const [id, select] = useState("");
   useEffect(() => {
-    window.onhashchange = () => go(location.hash);
+    window.onhashchange = () => {
+      go(location.hash);
+      window.scrollTo(0, 0);
+    };
+    const linked = location.hash.match(/^#compare\/(\d+)$/);
+    if (linked) select(linked[1]);
     fetch("./catalog.json")
       .then((r) => r.json())
       .then(set)

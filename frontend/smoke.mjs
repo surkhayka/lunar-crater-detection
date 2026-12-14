@@ -19,6 +19,25 @@ try {
   await page.locator(".site").first().waitFor();
   await page.waitForTimeout(1200);
   if (process.env.CAPTURE) await page.screenshot({ path: "../work/home.png" });
+  async function checkGlobe() {
+    // The title and controls must stay outside the WebGL drawing surface.
+    await page.locator(".planet canvas").waitFor();
+    const zoom = page.getByRole("button", { name: "Zoom in" });
+    for (let i = 0; i < 6; i++) await zoom.click();
+    const viewport = await page.locator(".planet canvas").boundingBox();
+    const heading = await page.locator(".intro").boundingBox();
+    const toolbar = await page.locator(".mapbar").boundingBox();
+    assert.ok(heading.y + heading.height <= viewport.y + 1);
+    assert.ok(viewport.y + viewport.height <= toolbar.y + 1);
+    await page.getByRole("button", { name: "Recenter" }).click();
+  }
+  await checkGlobe();
+  const search = page.getByRole("textbox", {
+    name: "Search observation sites",
+  });
+  await search.fill("NAC 067");
+  assert.equal(await page.locator(".site").count(), 1);
+  await page.getByRole("button", { name: "Clear search" }).click();
   await page.getByText("Compare images").click();
   async function run() {
     await page.getByText("Run analysis").click();
@@ -31,6 +50,14 @@ try {
     );
   }
   await run();
+  await page
+    .getByRole("button", { name: "Inspect change 1", exact: true })
+    .click();
+  assert.equal(
+    await page.locator(".results button").first().getAttribute("aria-pressed"),
+    "true",
+  );
+  await page.getByRole("button", { name: "Fit" }).click();
   await page.getByText("Candidate 1", { exact: false }).first().click();
   await page.getByText("Reveal reference").click();
   await page.locator(".truth").waitFor();
@@ -65,6 +92,7 @@ try {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.getByRole("link", { name: "Moontrace" }).click();
     await page.locator(".site").first().waitFor();
+    await checkGlobe();
     assert.ok(
       await page.evaluate(
         () => document.documentElement.scrollWidth <= innerWidth,
